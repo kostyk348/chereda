@@ -1,6 +1,19 @@
+<div align="center">
+
+<img src="docs/banner.svg" alt="chereda banner" width="1000">
+
 # Череда
 
-Формат работы, где единица — **петля обязательства**, а ось — **чей ход**.
+### Формат работы, где единица — петля обязательства, а ось — чей ход.
+
+[![CI](https://github.com/kostyk348/chereda/actions/workflows/tests.yml/badge.svg)](https://github.com/kostyk348/chereda/actions/workflows/tests.yml)
+[![Release](https://img.shields.io/github/v/release/kostyk348/chereda?sort=semver&color=0ea5e9&label=release)](https://github.com/kostyk348/chereda/releases)
+[![Language](https://img.shields.io/badge/lang-Rust-blueviolet)](https://github.com/kostyk348/chereda)
+
+</div>
+
+---
+
 
 Не доска, не очередь, не карточки. Петля — это разговор двоих: заказчик просит,
 делающий обещает, объявляет сделанное с доказательством, заказчик признаёт или
